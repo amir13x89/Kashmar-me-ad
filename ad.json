@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "type": "image",
-  "src": "لینک-عکس",
+  "src": "https://raw.githubusercontent.com/amir13x89/Kashmar-me-ad/refs/heads/main/ad.jpg",
   "link": "لینک-سایت-تبلیغاتی",
   "maxWidth": 170
 }
