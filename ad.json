@@ -1,6 +1,8 @@
 {
   "enabled": true,
   "type": "image",
-  "src": "https://raw.githubusercontent.com/amir13x89/Kashmar-me-ad/refs/heads/main/ad-vgdl(1).png",
-  "link": "https://lic.asandownload.ir/eset"
+  "src": "https://raw.githubusercontent.com/amir13x89/Kashmar-me-ad/refs/heads/main/ad.jpg",
+  "link": "",
+  "width": 100,
+  "height": 100
 }
