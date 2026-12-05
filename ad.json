@@ -1,7 +1,6 @@
 {
   "enabled": true,
-  "img": "https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png",
-  "title": "تبلیغ تست",
-  "desc": "روی من کلیک کن",
-  "link": "https://www.google.com"
+  "type": "image",
+  "src": "https://img.asandownload.ir/Panel/Node32-C.gif",
+  "link": "https://lic.asandownload.ir/eset"
 }
